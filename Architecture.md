@@ -47,3 +47,7 @@ This document provides a high-level overview of the Figuro GUI toolkit's archite
     * **Context (`context.nim`):** Manages OpenGL state, matrix transformations, and drawing commands.
     * **Windowing (`window.nim`):** Interfaces with the underlying windowing system (via `windex`).
 * **Render Tree (`transfer.nim`):** Converts the UI node tree into a structure optimized for rendering (`Renders`, `RenderList`, `Node`), potentially organized by Z-level for layering.
+
+---
+
+See https://deepwiki.com/elcritch/figuro for a more detailed description (AI generated and maybe contain some errors).
